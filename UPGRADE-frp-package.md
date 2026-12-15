@@ -1,7 +1,7 @@
 # frp-package 内核升级说明（0.66.0 → 0.72.1）
 
 本目录是在 frp **0.72.1** 官方源码基础上，完整移植 frp-package（基于 0.66.0）全部二开能力后的产物。
-模块路径保持 `github.com/SianHH/frp-package`，对外 API 兼容原有调用方。
+模块路径保持 `github.com/david88558855/frp-package`，对外 API 兼容原有调用方。
 
 ## 一、升级基线
 
