@@ -21,7 +21,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/SianHH/frp-package/pkg/util/util"
+	"github.com/david88558855/frp-package/pkg/util/util"
 )
 
 type HTTPAuthMiddleware struct {

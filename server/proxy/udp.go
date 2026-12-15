@@ -26,12 +26,12 @@ import (
 	"github.com/fatedier/golib/errors"
 	libio "github.com/fatedier/golib/io"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/proto/udp"
-	"github.com/SianHH/frp-package/pkg/util/limit"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/server/metrics"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/proto/udp"
+	"github.com/david88558855/frp-package/pkg/util/limit"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/server/metrics"
 )
 
 func init() {

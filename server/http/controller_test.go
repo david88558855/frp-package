@@ -19,9 +19,9 @@ import (
 	"testing"
 	"time"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/proto/wire"
-	"github.com/SianHH/frp-package/server/registry"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/proto/wire"
+	"github.com/david88558855/frp-package/server/registry"
 )
 
 func TestGetConfFromConfigurerKeepsPluginFields(t *testing.T) {

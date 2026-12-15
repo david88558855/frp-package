@@ -28,13 +28,13 @@ import (
 	quic "github.com/apernet/quic-go"
 	"github.com/samber/lo"
 
-	"github.com/SianHH/frp-package/pkg/congestion"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/proto/wire"
-	"github.com/SianHH/frp-package/pkg/transport"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
+	"github.com/david88558855/frp-package/pkg/congestion"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/proto/wire"
+	"github.com/david88558855/frp-package/pkg/transport"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
 )
 
 // Connector is an interface for establishing connections to the server.

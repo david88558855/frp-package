@@ -20,16 +20,16 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/SianHH/frp-package/client/proxy"
-	"github.com/SianHH/frp-package/client/visitor"
-	"github.com/SianHH/frp-package/pkg/auth"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/naming"
-	"github.com/SianHH/frp-package/pkg/transport"
-	"github.com/SianHH/frp-package/pkg/util/wait"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
-	"github.com/SianHH/frp-package/pkg/vnet"
+	"github.com/david88558855/frp-package/client/proxy"
+	"github.com/david88558855/frp-package/client/visitor"
+	"github.com/david88558855/frp-package/pkg/auth"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/naming"
+	"github.com/david88558855/frp-package/pkg/transport"
+	"github.com/david88558855/frp-package/pkg/util/wait"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
+	"github.com/david88558855/frp-package/pkg/vnet"
 )
 
 type SessionContext struct {

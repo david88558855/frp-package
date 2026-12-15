@@ -30,12 +30,12 @@ import (
 	"k8s.io/apimachinery/pkg/util/sets"
 	"k8s.io/apimachinery/pkg/util/yaml"
 
-	"github.com/SianHH/frp-package/pkg/config/legacy"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/config/v1/validation"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/util/jsonx"
-	"github.com/SianHH/frp-package/pkg/util/util"
+	"github.com/david88558855/frp-package/pkg/config/legacy"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/config/v1/validation"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/util/jsonx"
+	"github.com/david88558855/frp-package/pkg/util/util"
 )
 
 var glbEnvs map[string]string

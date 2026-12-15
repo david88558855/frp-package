@@ -15,7 +15,7 @@
 package metrics
 
 import (
-	"github.com/SianHH/frp-package/pkg/metrics/aggregate"
+	"github.com/david88558855/frp-package/pkg/metrics/aggregate"
 )
 
 var (

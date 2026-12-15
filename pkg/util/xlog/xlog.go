@@ -20,7 +20,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/SianHH/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/pkg/util/log"
 )
 
 type LogPrefix struct {

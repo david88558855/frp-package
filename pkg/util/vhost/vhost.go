@@ -22,9 +22,9 @@ import (
 
 	"golang.org/x/time/rate"
 
-	"github.com/SianHH/frp-package/pkg/util/log"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
+	"github.com/david88558855/frp-package/pkg/util/log"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
 )
 
 type RouteInfo string

@@ -26,8 +26,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	plugin "github.com/SianHH/frp-package/pkg/plugin/client"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
+	plugin "github.com/david88558855/frp-package/pkg/plugin/client"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
 )
 
 type reloadError struct {

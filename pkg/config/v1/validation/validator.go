@@ -3,7 +3,7 @@ package validation
 import (
 	"fmt"
 
-	"github.com/SianHH/frp-package/pkg/policy/security"
+	"github.com/david88558855/frp-package/pkg/policy/security"
 )
 
 // ConfigValidator holds the context dependencies for configuration validation.

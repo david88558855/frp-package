@@ -19,10 +19,10 @@ import (
 	"reflect"
 	"slices"
 
-	"github.com/SianHH/frp-package/pkg/config/types"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/util/jsonx"
-	"github.com/SianHH/frp-package/pkg/util/util"
+	"github.com/david88558855/frp-package/pkg/config/types"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/util/jsonx"
+	"github.com/david88558855/frp-package/pkg/util/util"
 )
 
 type ProxyTransport struct {

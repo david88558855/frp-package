@@ -5,7 +5,7 @@ package frps
 import (
 	"embed"
 
-	"github.com/SianHH/frp-package/assets"
+	"github.com/david88558855/frp-package/assets"
 )
 
 //go:embed dist

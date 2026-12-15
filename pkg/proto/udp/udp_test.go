@@ -7,7 +7,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/SianHH/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/msg"
 )
 
 func TestUdpPacket(t *testing.T) {

@@ -3,7 +3,7 @@ package event
 import (
 	"errors"
 
-	"github.com/SianHH/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/msg"
 )
 
 var ErrPayloadType = errors.New("error payload type")

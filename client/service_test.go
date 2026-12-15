@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/SianHH/frp-package/pkg/config/source"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/config/source"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 )
 
 type failingConnector struct {

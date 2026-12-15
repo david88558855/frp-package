@@ -7,12 +7,12 @@ import (
 	"sync"
 	"time"
 
-	"github.com/SianHH/frp-package/client"
-	"github.com/SianHH/frp-package/pkg/config/source"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/config/v1/validation"
-	"github.com/SianHH/frp-package/pkg/policy/featuregate"
-	"github.com/SianHH/frp-package/pkg/policy/security"
+	"github.com/david88558855/frp-package/client"
+	"github.com/david88558855/frp-package/pkg/config/source"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/config/v1/validation"
+	"github.com/david88558855/frp-package/pkg/policy/featuregate"
+	"github.com/david88558855/frp-package/pkg/policy/security"
 )
 
 // startupGrace 是 Start 等待同步启动失败的窗口，与旧版 time.Sleep 行为一致。

@@ -3,9 +3,9 @@ package frpc
 import (
 	"bytes"
 	"fmt"
-	"github.com/SianHH/frp-package/pkg/config"
-	"github.com/SianHH/frp-package/pkg/config/legacy"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/config"
+	"github.com/david88558855/frp-package/pkg/config/legacy"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 	"github.com/samber/lo"
 	"k8s.io/apimachinery/pkg/util/sets"
 )

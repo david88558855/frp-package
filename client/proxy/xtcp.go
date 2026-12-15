@@ -26,12 +26,12 @@ import (
 	fmux "github.com/fatedier/yamux"
 	"github.com/apernet/quic-go"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/naming"
-	"github.com/SianHH/frp-package/pkg/nathole"
-	"github.com/SianHH/frp-package/pkg/transport"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/naming"
+	"github.com/david88558855/frp-package/pkg/nathole"
+	"github.com/david88558855/frp-package/pkg/transport"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
 )
 
 func init() {

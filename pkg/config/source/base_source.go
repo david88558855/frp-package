@@ -17,7 +17,7 @@ package source
 import (
 	"sync"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 )
 
 // baseSource provides shared state and behavior for Source implementations.

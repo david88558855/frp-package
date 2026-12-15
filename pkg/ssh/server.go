@@ -29,15 +29,15 @@ import (
 	flag "github.com/spf13/pflag"
 	"golang.org/x/crypto/ssh"
 
-	"github.com/SianHH/frp-package/client/proxy"
-	"github.com/SianHH/frp-package/pkg/config"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/util/log"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/pkg/util/util"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
-	"github.com/SianHH/frp-package/pkg/virtual"
+	"github.com/david88558855/frp-package/client/proxy"
+	"github.com/david88558855/frp-package/pkg/config"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/util/log"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/util/util"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
+	"github.com/david88558855/frp-package/pkg/virtual"
 )
 
 const (

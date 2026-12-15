@@ -6,11 +6,11 @@ import (
 
 	"github.com/onsi/ginkgo/v2"
 
-	plugin "github.com/SianHH/frp-package/pkg/plugin/server"
-	"github.com/SianHH/frp-package/pkg/transport"
-	"github.com/SianHH/frp-package/test/e2e/framework"
-	"github.com/SianHH/frp-package/test/e2e/framework/consts"
-	pluginpkg "github.com/SianHH/frp-package/test/e2e/pkg/plugin"
+	plugin "github.com/david88558855/frp-package/pkg/plugin/server"
+	"github.com/david88558855/frp-package/pkg/transport"
+	"github.com/david88558855/frp-package/test/e2e/framework"
+	"github.com/david88558855/frp-package/test/e2e/framework/consts"
+	pluginpkg "github.com/david88558855/frp-package/test/e2e/pkg/plugin"
 )
 
 var _ = ginkgo.Describe("[Feature: Server-Plugins]", func() {

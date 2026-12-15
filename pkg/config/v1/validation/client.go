@@ -22,9 +22,9 @@ import (
 
 	"github.com/samber/lo"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/policy/featuregate"
-	"github.com/SianHH/frp-package/pkg/policy/security"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/policy/featuregate"
+	"github.com/david88558855/frp-package/pkg/policy/security"
 )
 
 func (v *ConfigValidator) ValidateClientCommonConfig(c *v1.ClientCommonConfig) (Warning, error) {

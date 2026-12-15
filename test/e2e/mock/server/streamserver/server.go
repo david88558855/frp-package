@@ -7,8 +7,8 @@ import (
 	"net"
 	"strconv"
 
-	libnet "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/test/e2e/pkg/rpc"
+	libnet "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/test/e2e/pkg/rpc"
 )
 
 type Type string

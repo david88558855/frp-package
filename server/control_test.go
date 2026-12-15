@@ -26,13 +26,13 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/SianHH/frp-package/pkg/auth"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	plugin "github.com/SianHH/frp-package/pkg/plugin/server"
-	"github.com/SianHH/frp-package/server/controller"
-	"github.com/SianHH/frp-package/server/proxy"
-	"github.com/SianHH/frp-package/server/registry"
+	"github.com/david88558855/frp-package/pkg/auth"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	plugin "github.com/david88558855/frp-package/pkg/plugin/server"
+	"github.com/david88558855/frp-package/server/controller"
+	"github.com/david88558855/frp-package/server/proxy"
+	"github.com/david88558855/frp-package/server/registry"
 )
 
 func TestControlPendingReplacementFinishesWithoutStarting(t *testing.T) {

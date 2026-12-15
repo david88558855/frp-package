@@ -14,7 +14,7 @@
 
 package source
 
-import v1 "github.com/SianHH/frp-package/pkg/config/v1"
+import v1 "github.com/david88558855/frp-package/pkg/config/v1"
 
 // ConfigSource implements Source for in-memory configuration.
 // All operations are thread-safe.

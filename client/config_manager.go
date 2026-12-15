@@ -6,13 +6,13 @@ import (
 	"os"
 	"time"
 
-	"github.com/SianHH/frp-package/client/configmgmt"
-	"github.com/SianHH/frp-package/client/proxy"
-	"github.com/SianHH/frp-package/pkg/config"
-	"github.com/SianHH/frp-package/pkg/config/source"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/config/v1/validation"
-	"github.com/SianHH/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/client/configmgmt"
+	"github.com/david88558855/frp-package/client/proxy"
+	"github.com/david88558855/frp-package/pkg/config"
+	"github.com/david88558855/frp-package/pkg/config/source"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/config/v1/validation"
+	"github.com/david88558855/frp-package/pkg/util/log"
 )
 
 type serviceConfigManager struct {

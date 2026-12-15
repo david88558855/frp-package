@@ -26,13 +26,13 @@ import (
 
 	"github.com/samber/lo"
 
-	"github.com/SianHH/frp-package/pkg/auth"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/proto/wire"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/pkg/util/version"
-	"github.com/SianHH/frp-package/pkg/vnet"
+	"github.com/david88558855/frp-package/pkg/auth"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/proto/wire"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/util/version"
+	"github.com/david88558855/frp-package/pkg/vnet"
 )
 
 type controlSessionDialer struct {

@@ -18,8 +18,8 @@ import (
 	"context"
 	"fmt"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
 )
 
 type Setter interface {

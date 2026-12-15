@@ -17,7 +17,7 @@ package validation
 import (
 	"errors"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 )
 
 func ValidateClientPluginOptions(c v1.ClientPluginOptions) error {

@@ -20,7 +20,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 )
 
 // TestClientRouterDeleteRouteRequiresMatchingConnection verifies that a stale

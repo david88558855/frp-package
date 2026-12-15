@@ -22,8 +22,8 @@ import (
 	"github.com/fatedier/golib/errors"
 	"github.com/fatedier/golib/pool"
 
-	"github.com/SianHH/frp-package/pkg/msg"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/msg"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
 )
 
 func NewUDPPacket(buf []byte, laddr, raddr *net.UDPAddr) *msg.UDPPacket {

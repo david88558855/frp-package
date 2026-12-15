@@ -19,9 +19,9 @@ import (
 
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
-	httppkg "github.com/SianHH/frp-package/pkg/util/http"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
-	adminapi "github.com/SianHH/frp-package/server/http"
+	httppkg "github.com/david88558855/frp-package/pkg/util/http"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
+	adminapi "github.com/david88558855/frp-package/server/http"
 )
 
 func (svr *Service) registerRouteHandlers(helper *httppkg.RouterRegisterHelper) {

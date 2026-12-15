@@ -22,13 +22,13 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/SianHH/frp-package/pkg/config"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/config/v1/validation"
-	"github.com/SianHH/frp-package/pkg/policy/security"
-	"github.com/SianHH/frp-package/pkg/util/log"
-	"github.com/SianHH/frp-package/pkg/util/version"
-	"github.com/SianHH/frp-package/server"
+	"github.com/david88558855/frp-package/pkg/config"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/config/v1/validation"
+	"github.com/david88558855/frp-package/pkg/policy/security"
+	"github.com/david88558855/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/pkg/util/version"
+	"github.com/david88558855/frp-package/server"
 )
 
 var (
@@ -52,7 +52,7 @@ func init() {
 
 var rootCmd = &cobra.Command{
 	Use:   "frps",
-	Short: "frps is the server of frp (https://github.com/SianHH/frp-package)",
+	Short: "frps is the server of frp (https://github.com/david88558855/frp-package)",
 	RunE: func(cmd *cobra.Command, args []string) error {
 		if showVersion {
 			fmt.Println(version.Full())

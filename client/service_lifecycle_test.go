@@ -10,10 +10,10 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/SianHH/frp-package/pkg/config/source"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/config/v1/validation"
-	"github.com/SianHH/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/config/source"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/config/v1/validation"
+	"github.com/david88558855/frp-package/pkg/msg"
 )
 
 func newLifecycleTestService(t *testing.T, creator func(context.Context, *v1.ClientCommonConfig) Connector) (*Service, string) {

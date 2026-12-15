@@ -24,10 +24,10 @@ import (
 
 	"github.com/fatedier/golib/errors"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/proto/udp"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/proto/udp"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
 )
 
 func init() {

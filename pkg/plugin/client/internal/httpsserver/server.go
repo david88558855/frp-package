@@ -28,8 +28,8 @@ import (
 
 	"github.com/samber/lo"
 
-	"github.com/SianHH/frp-package/pkg/transport"
-	httppkg "github.com/SianHH/frp-package/pkg/util/http"
+	"github.com/david88558855/frp-package/pkg/transport"
+	httppkg "github.com/david88558855/frp-package/pkg/util/http"
 )
 
 // snapshot is immutable after publication. Errors retain the last usable pair.

@@ -25,15 +25,15 @@ import (
 
 	"github.com/fatedier/golib/errors"
 
-	"github.com/SianHH/frp-package/client/event"
-	"github.com/SianHH/frp-package/client/health"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/naming"
-	plugin "github.com/SianHH/frp-package/pkg/plugin/client"
-	"github.com/SianHH/frp-package/pkg/transport"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
-	"github.com/SianHH/frp-package/pkg/vnet"
+	"github.com/david88558855/frp-package/client/event"
+	"github.com/david88558855/frp-package/client/health"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/naming"
+	plugin "github.com/david88558855/frp-package/pkg/plugin/client"
+	"github.com/david88558855/frp-package/pkg/transport"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
+	"github.com/david88558855/frp-package/pkg/vnet"
 )
 
 const (

@@ -20,8 +20,8 @@ import (
 	"slices"
 	"strings"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	utilvalidation "github.com/SianHH/frp-package/pkg/util/validation"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	utilvalidation "github.com/david88558855/frp-package/pkg/util/validation"
 )
 
 func validateProxyBaseConfigForClient(c *v1.ProxyBaseConfig) error {

@@ -24,15 +24,15 @@ import (
 
 	libio "github.com/fatedier/golib/io"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/naming"
-	plugin "github.com/SianHH/frp-package/pkg/plugin/visitor"
-	"github.com/SianHH/frp-package/pkg/transport"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/pkg/util/util"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
-	"github.com/SianHH/frp-package/pkg/vnet"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/naming"
+	plugin "github.com/david88558855/frp-package/pkg/plugin/visitor"
+	"github.com/david88558855/frp-package/pkg/transport"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/util/util"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
+	"github.com/david88558855/frp-package/pkg/vnet"
 )
 
 // Helper wraps some functions for visitor to use.

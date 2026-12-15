@@ -26,8 +26,8 @@ import (
 
 	fmux "github.com/fatedier/yamux"
 
-	"github.com/SianHH/frp-package/pkg/proto/wire"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/proto/wire"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
 )
 
 // Delay one real TCP write without injecting an error. The stream's write

@@ -29,9 +29,9 @@ import (
 	libio "github.com/fatedier/golib/io"
 	libnet "github.com/fatedier/golib/net"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/pkg/util/util"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/util/util"
 )
 
 func init() {

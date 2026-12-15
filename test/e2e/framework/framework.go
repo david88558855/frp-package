@@ -11,9 +11,9 @@ import (
 
 	"github.com/onsi/ginkgo/v2"
 
-	"github.com/SianHH/frp-package/test/e2e/mock/server"
-	"github.com/SianHH/frp-package/test/e2e/pkg/port"
-	"github.com/SianHH/frp-package/test/e2e/pkg/process"
+	"github.com/david88558855/frp-package/test/e2e/mock/server"
+	"github.com/david88558855/frp-package/test/e2e/pkg/port"
+	"github.com/david88558855/frp-package/test/e2e/pkg/process"
 )
 
 type Options struct {

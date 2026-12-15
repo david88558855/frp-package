@@ -35,11 +35,11 @@ import (
 	quic "github.com/apernet/quic-go"
 	"github.com/stretchr/testify/require"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	plugin "github.com/SianHH/frp-package/pkg/plugin/server"
-	"github.com/SianHH/frp-package/pkg/util/util"
-	"github.com/SianHH/frp-package/pkg/util/version"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	plugin "github.com/david88558855/frp-package/pkg/plugin/server"
+	"github.com/david88558855/frp-package/pkg/util/util"
+	"github.com/david88558855/frp-package/pkg/util/version"
 )
 
 const preLoginTestAuth = "prelogin-gate-test-auth"

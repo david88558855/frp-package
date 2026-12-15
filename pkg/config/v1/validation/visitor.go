@@ -19,7 +19,7 @@ import (
 	"fmt"
 	"slices"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 )
 
 func ValidateVisitorConfigurer(c v1.VisitorConfigurer) error {

@@ -20,7 +20,7 @@ import (
 
 	clocktesting "k8s.io/utils/clock/testing"
 
-	"github.com/SianHH/frp-package/pkg/proto/wire"
+	"github.com/david88558855/frp-package/pkg/proto/wire"
 )
 
 func TestClientRegistryRegisterStoresWireProtocol(t *testing.T) {

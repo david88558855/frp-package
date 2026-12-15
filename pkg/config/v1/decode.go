@@ -19,7 +19,7 @@ import (
 	"fmt"
 	"reflect"
 
-	"github.com/SianHH/frp-package/pkg/util/jsonx"
+	"github.com/david88558855/frp-package/pkg/util/jsonx"
 )
 
 type DecodeOptions struct {

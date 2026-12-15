@@ -19,9 +19,9 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/policy/featuregate"
-	"github.com/SianHH/frp-package/pkg/policy/security"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/policy/featuregate"
+	"github.com/david88558855/frp-package/pkg/policy/security"
 )
 
 func validateClientFeatureGates(t *testing.T, gates map[string]bool, virtualNetAddress string) error {

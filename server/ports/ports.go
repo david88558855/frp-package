@@ -9,7 +9,7 @@ import (
 
 	"k8s.io/utils/clock"
 
-	"github.com/SianHH/frp-package/pkg/config/types"
+	"github.com/david88558855/frp-package/pkg/config/types"
 )
 
 const (

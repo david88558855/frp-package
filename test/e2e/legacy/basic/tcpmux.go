@@ -8,12 +8,12 @@ import (
 
 	"github.com/onsi/ginkgo/v2"
 
-	httppkg "github.com/SianHH/frp-package/pkg/util/http"
-	"github.com/SianHH/frp-package/test/e2e/framework"
-	"github.com/SianHH/frp-package/test/e2e/framework/consts"
-	"github.com/SianHH/frp-package/test/e2e/mock/server/streamserver"
-	"github.com/SianHH/frp-package/test/e2e/pkg/request"
-	"github.com/SianHH/frp-package/test/e2e/pkg/rpc"
+	httppkg "github.com/david88558855/frp-package/pkg/util/http"
+	"github.com/david88558855/frp-package/test/e2e/framework"
+	"github.com/david88558855/frp-package/test/e2e/framework/consts"
+	"github.com/david88558855/frp-package/test/e2e/mock/server/streamserver"
+	"github.com/david88558855/frp-package/test/e2e/pkg/request"
+	"github.com/david88558855/frp-package/test/e2e/pkg/rpc"
 )
 
 var _ = ginkgo.Describe("[Feature: TCPMUX httpconnect]", func() {

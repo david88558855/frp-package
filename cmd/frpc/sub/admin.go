@@ -24,9 +24,9 @@ import (
 	"github.com/rodaine/table"
 	"github.com/spf13/cobra"
 
-	"github.com/SianHH/frp-package/pkg/config"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	clientsdk "github.com/SianHH/frp-package/pkg/sdk/client"
+	"github.com/david88558855/frp-package/pkg/config"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	clientsdk "github.com/david88558855/frp-package/pkg/sdk/client"
 )
 
 var adminAPITimeout = 30 * time.Second

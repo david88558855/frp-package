@@ -22,8 +22,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/SianHH/frp-package/assets"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/assets"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 )
 
 func newTestMetricsServer(t *testing.T, pprofEnabled bool, handler http.Handler) *Server {

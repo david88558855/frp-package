@@ -19,7 +19,7 @@ import (
 	"net/url"
 	"strings"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 )
 
 func ValidateOIDCClientCredentialsConfig(c *v1.AuthOIDCClientConfig) error {

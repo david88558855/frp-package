@@ -3,7 +3,7 @@ package prometheus
 import (
 	"github.com/prometheus/client_golang/prometheus"
 
-	"github.com/SianHH/frp-package/server/metrics"
+	"github.com/david88558855/frp-package/server/metrics"
 )
 
 const (

@@ -20,7 +20,7 @@ import (
 
 	"gopkg.in/ini.v1"
 
-	"github.com/SianHH/frp-package/pkg/config/types"
+	"github.com/david88558855/frp-package/pkg/config/types"
 )
 
 type ProxyType string

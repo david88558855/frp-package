@@ -4,7 +4,7 @@ import (
 	"github.com/apernet/quic-go"
 	"github.com/apernet/quic-go/congestion"
 
-	"github.com/SianHH/frp-package/pkg/congestion/bbr"
+	"github.com/david88558855/frp-package/pkg/congestion/bbr"
 )
 
 // UseBBR replaces the connection's congestion controller with BBR.

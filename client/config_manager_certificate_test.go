@@ -36,14 +36,14 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/SianHH/frp-package/client/proxy"
-	"github.com/SianHH/frp-package/client/visitor"
-	"github.com/SianHH/frp-package/pkg/config"
-	"github.com/SianHH/frp-package/pkg/config/source"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/policy/security"
-	"github.com/SianHH/frp-package/pkg/transport"
+	"github.com/david88558855/frp-package/client/proxy"
+	"github.com/david88558855/frp-package/client/visitor"
+	"github.com/david88558855/frp-package/pkg/config"
+	"github.com/david88558855/frp-package/pkg/config/source"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/policy/security"
+	"github.com/david88558855/frp-package/pkg/transport"
 )
 
 type certificateReloadSender struct{ started chan string }

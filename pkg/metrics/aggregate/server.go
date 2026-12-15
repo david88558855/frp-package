@@ -15,9 +15,9 @@
 package aggregate
 
 import (
-	"github.com/SianHH/frp-package/pkg/metrics/mem"
-	"github.com/SianHH/frp-package/pkg/metrics/prometheus"
-	"github.com/SianHH/frp-package/server/metrics"
+	"github.com/david88558855/frp-package/pkg/metrics/mem"
+	"github.com/david88558855/frp-package/pkg/metrics/prometheus"
+	"github.com/david88558855/frp-package/server/metrics"
 )
 
 // EnableMem start to mark metrics to memory monitor system.

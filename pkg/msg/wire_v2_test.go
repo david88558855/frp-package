@@ -21,7 +21,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/SianHH/frp-package/pkg/proto/wire"
+	"github.com/david88558855/frp-package/pkg/proto/wire"
 )
 
 func TestV2ReadWriterRoundTrip(t *testing.T) {

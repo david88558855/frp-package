@@ -22,7 +22,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/SianHH/frp-package/pkg/proto/wire"
+	"github.com/david88558855/frp-package/pkg/proto/wire"
 )
 
 type ReadWriter interface {

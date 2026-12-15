@@ -21,7 +21,7 @@ import (
 
 	"github.com/fatedier/golib/errors"
 
-	"github.com/SianHH/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/msg"
 )
 
 type MessageTransporter interface {

@@ -17,8 +17,8 @@ package validation
 import (
 	"fmt"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/policy/security"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/policy/security"
 )
 
 func (v *ConfigValidator) validateAuthTokenSource(token string, tokenSource *v1.ValueSource) error {

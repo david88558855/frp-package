@@ -19,9 +19,9 @@ import (
 	"fmt"
 	"net"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/util/tcpmux"
-	"github.com/SianHH/frp-package/pkg/util/vhost"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/util/tcpmux"
+	"github.com/david88558855/frp-package/pkg/util/vhost"
 )
 
 // TCPMuxGroupCtl manages all TCPMuxGroups.

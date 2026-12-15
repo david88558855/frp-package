@@ -15,11 +15,11 @@ import (
 	"github.com/onsi/ginkgo/v2"
 	"github.com/onsi/gomega"
 
-	"github.com/SianHH/frp-package/pkg/util/log"
-	"github.com/SianHH/frp-package/test/e2e/framework"
-	"github.com/SianHH/frp-package/test/e2e/framework/consts"
-	"github.com/SianHH/frp-package/test/e2e/pkg/port"
-	"github.com/SianHH/frp-package/test/e2e/pkg/process"
+	"github.com/david88558855/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/test/e2e/framework"
+	"github.com/david88558855/frp-package/test/e2e/framework/consts"
+	"github.com/david88558855/frp-package/test/e2e/pkg/port"
+	"github.com/david88558855/frp-package/test/e2e/pkg/process"
 )
 
 type compatTestContext struct {

@@ -6,9 +6,9 @@ import (
 	"io"
 	"net/http"
 
-	plugin "github.com/SianHH/frp-package/pkg/plugin/server"
-	"github.com/SianHH/frp-package/pkg/util/log"
-	"github.com/SianHH/frp-package/test/e2e/mock/server/httpserver"
+	plugin "github.com/david88558855/frp-package/pkg/plugin/server"
+	"github.com/david88558855/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/test/e2e/mock/server/httpserver"
 )
 
 type Handler func(req *plugin.Request) *plugin.Response

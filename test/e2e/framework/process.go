@@ -9,10 +9,10 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/SianHH/frp-package/pkg/config"
-	flog "github.com/SianHH/frp-package/pkg/util/log"
-	"github.com/SianHH/frp-package/test/e2e/framework/consts"
-	"github.com/SianHH/frp-package/test/e2e/pkg/process"
+	"github.com/david88558855/frp-package/pkg/config"
+	flog "github.com/david88558855/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/test/e2e/framework/consts"
+	"github.com/david88558855/frp-package/test/e2e/pkg/process"
 )
 
 // RunProcesses starts one frps and zero or more frpc processes from templates.

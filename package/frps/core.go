@@ -5,9 +5,9 @@ import (
 	"errors"
 	"sync"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	plugin "github.com/SianHH/frp-package/pkg/plugin/server"
-	"github.com/SianHH/frp-package/server"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	plugin "github.com/david88558855/frp-package/pkg/plugin/server"
+	"github.com/david88558855/frp-package/server"
 )
 
 type Option func(s *Service) error

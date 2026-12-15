@@ -25,10 +25,10 @@ import (
 
 	"github.com/fatedier/golib/pool"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/plugin/client/internal/httpsserver"
-	"github.com/SianHH/frp-package/pkg/util/log"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/plugin/client/internal/httpsserver"
+	"github.com/david88558855/frp-package/pkg/util/log"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
 )
 
 const httpBridgeReadHeaderTimeout = 60 * time.Second

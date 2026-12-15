@@ -15,7 +15,7 @@
 package auth
 
 import (
-	"github.com/SianHH/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/msg"
 )
 
 var AlwaysPassVerifier = &alwaysPass{}

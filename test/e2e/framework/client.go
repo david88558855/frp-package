@@ -1,7 +1,7 @@
 package framework
 
 import (
-	clientsdk "github.com/SianHH/frp-package/pkg/sdk/client"
+	clientsdk "github.com/david88558855/frp-package/pkg/sdk/client"
 )
 
 func (f *Framework) APIClientForFrpc(port int) *clientsdk.Client {

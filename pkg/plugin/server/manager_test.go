@@ -25,8 +25,8 @@ import (
 
 	goliblog "github.com/fatedier/golib/log"
 
-	"github.com/SianHH/frp-package/pkg/msg"
-	frplog "github.com/SianHH/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/pkg/msg"
+	frplog "github.com/david88558855/frp-package/pkg/util/log"
 )
 
 type testPlugin struct {

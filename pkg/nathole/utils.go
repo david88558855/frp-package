@@ -21,7 +21,7 @@ import (
 
 	"github.com/fatedier/golib/crypto"
 
-	"github.com/SianHH/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/msg"
 )
 
 func EncodeMessage(m msg.Message, key []byte) ([]byte, error) {

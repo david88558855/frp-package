@@ -23,10 +23,10 @@ import (
 
 	"golang.org/x/crypto/ssh"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/transport"
-	"github.com/SianHH/frp-package/pkg/util/log"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/transport"
+	"github.com/david88558855/frp-package/pkg/util/log"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
 )
 
 type Gateway struct {

@@ -29,14 +29,14 @@ import (
 	quic "github.com/apernet/quic-go"
 	"golang.org/x/time/rate"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/naming"
-	"github.com/SianHH/frp-package/pkg/nathole"
-	"github.com/SianHH/frp-package/pkg/transport"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/pkg/util/util"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/naming"
+	"github.com/david88558855/frp-package/pkg/nathole"
+	"github.com/david88558855/frp-package/pkg/transport"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/util/util"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
 )
 
 var ErrNoTunnelSession = errors.New("no tunnel session")

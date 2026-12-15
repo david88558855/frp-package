@@ -15,8 +15,8 @@
 package ssh
 
 import (
-	"github.com/SianHH/frp-package/client/proxy"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/client/proxy"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 )
 
 func createSuccessInfo(user string, pc v1.ProxyConfigurer, ps *proxy.WorkingStatus) string {

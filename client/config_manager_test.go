@@ -7,11 +7,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/SianHH/frp-package/client/configmgmt"
-	"github.com/SianHH/frp-package/pkg/config/source"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/policy/security"
-	"github.com/SianHH/frp-package/pkg/vnet"
+	"github.com/david88558855/frp-package/client/configmgmt"
+	"github.com/david88558855/frp-package/pkg/config/source"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/policy/security"
+	"github.com/david88558855/frp-package/pkg/vnet"
 )
 
 func newTestRawTCPProxyConfig(name string) *v1.TCPProxyConfig {

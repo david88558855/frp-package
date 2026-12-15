@@ -15,9 +15,9 @@
 package main
 
 import (
-	_ "github.com/SianHH/frp-package/pkg/metrics"
-	"github.com/SianHH/frp-package/pkg/util/system"
-	_ "github.com/SianHH/frp-package/web/frps"
+	_ "github.com/david88558855/frp-package/pkg/metrics"
+	"github.com/david88558855/frp-package/pkg/util/system"
+	_ "github.com/david88558855/frp-package/web/frps"
 )
 
 func main() {

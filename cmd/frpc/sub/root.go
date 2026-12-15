@@ -28,14 +28,14 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/SianHH/frp-package/client"
-	"github.com/SianHH/frp-package/pkg/config"
-	"github.com/SianHH/frp-package/pkg/config/source"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/config/v1/validation"
-	"github.com/SianHH/frp-package/pkg/policy/security"
-	"github.com/SianHH/frp-package/pkg/util/log"
-	"github.com/SianHH/frp-package/pkg/util/version"
+	"github.com/david88558855/frp-package/client"
+	"github.com/david88558855/frp-package/pkg/config"
+	"github.com/david88558855/frp-package/pkg/config/source"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/config/v1/validation"
+	"github.com/david88558855/frp-package/pkg/policy/security"
+	"github.com/david88558855/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/pkg/util/version"
 )
 
 var (
@@ -58,7 +58,7 @@ func init() {
 
 var rootCmd = &cobra.Command{
 	Use:   "frpc",
-	Short: "frpc is the client of frp (https://github.com/SianHH/frp-package)",
+	Short: "frpc is the client of frp (https://github.com/david88558855/frp-package)",
 	RunE: func(cmd *cobra.Command, args []string) error {
 		if showVersion {
 			fmt.Println(version.Full())

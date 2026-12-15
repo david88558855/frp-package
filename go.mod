@@ -1,4 +1,4 @@
-module github.com/SianHH/frp-package
+module github.com/david88558855/frp-package
 
 go 1.26.0
 

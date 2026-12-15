@@ -15,9 +15,9 @@
 package main
 
 import (
-	"github.com/SianHH/frp-package/cmd/frpc/sub"
-	"github.com/SianHH/frp-package/pkg/util/system"
-	_ "github.com/SianHH/frp-package/web/frpc"
+	"github.com/david88558855/frp-package/cmd/frpc/sub"
+	"github.com/david88558855/frp-package/pkg/util/system"
+	_ "github.com/david88558855/frp-package/web/frpc"
 )
 
 func main() {

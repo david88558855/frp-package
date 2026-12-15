@@ -8,15 +8,15 @@ import (
 
 	_ "github.com/onsi/ginkgo/v2"
 
-	"github.com/SianHH/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/pkg/util/log"
 	// test source
-	"github.com/SianHH/frp-package/test/e2e/framework"
-	_ "github.com/SianHH/frp-package/test/e2e/legacy/basic"
-	_ "github.com/SianHH/frp-package/test/e2e/legacy/features"
-	_ "github.com/SianHH/frp-package/test/e2e/legacy/plugin"
-	_ "github.com/SianHH/frp-package/test/e2e/v1/basic"
-	_ "github.com/SianHH/frp-package/test/e2e/v1/features"
-	_ "github.com/SianHH/frp-package/test/e2e/v1/plugin"
+	"github.com/david88558855/frp-package/test/e2e/framework"
+	_ "github.com/david88558855/frp-package/test/e2e/legacy/basic"
+	_ "github.com/david88558855/frp-package/test/e2e/legacy/features"
+	_ "github.com/david88558855/frp-package/test/e2e/legacy/plugin"
+	_ "github.com/david88558855/frp-package/test/e2e/v1/basic"
+	_ "github.com/david88558855/frp-package/test/e2e/v1/features"
+	_ "github.com/david88558855/frp-package/test/e2e/v1/plugin"
 )
 
 // handleFlags sets up all flags and parses the command line.

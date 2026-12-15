@@ -19,8 +19,8 @@ import (
 	"fmt"
 	"net"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/vnet"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/vnet"
 )
 
 // PluginContext provides the necessary context and callbacks for visitor plugins.

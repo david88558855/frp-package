@@ -17,8 +17,8 @@ package v1
 import (
 	"github.com/samber/lo"
 
-	"github.com/SianHH/frp-package/pkg/config/types"
-	"github.com/SianHH/frp-package/pkg/util/util"
+	"github.com/david88558855/frp-package/pkg/config/types"
+	"github.com/david88558855/frp-package/pkg/util/util"
 )
 
 type ServerConfig struct {

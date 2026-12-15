@@ -14,8 +14,8 @@ import (
 
 	libnet "github.com/fatedier/golib/net"
 
-	httppkg "github.com/SianHH/frp-package/pkg/util/http"
-	"github.com/SianHH/frp-package/test/e2e/pkg/rpc"
+	httppkg "github.com/david88558855/frp-package/pkg/util/http"
+	"github.com/david88558855/frp-package/test/e2e/pkg/rpc"
 )
 
 type Request struct {

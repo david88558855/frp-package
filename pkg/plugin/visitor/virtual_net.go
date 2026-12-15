@@ -25,9 +25,9 @@ import (
 	"sync"
 	"time"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	netutil "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	netutil "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
 )
 
 func init() {

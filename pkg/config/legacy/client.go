@@ -23,8 +23,8 @@ import (
 
 	"gopkg.in/ini.v1"
 
-	legacyauth "github.com/SianHH/frp-package/pkg/auth/legacy"
-	"github.com/SianHH/frp-package/pkg/util/util"
+	legacyauth "github.com/david88558855/frp-package/pkg/auth/legacy"
+	"github.com/david88558855/frp-package/pkg/util/util"
 )
 
 // ClientCommonConf is the configuration parsed from ini.

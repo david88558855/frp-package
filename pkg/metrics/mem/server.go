@@ -20,9 +20,9 @@ import (
 
 	"k8s.io/utils/clock"
 
-	"github.com/SianHH/frp-package/pkg/util/log"
-	"github.com/SianHH/frp-package/pkg/util/metric"
-	server "github.com/SianHH/frp-package/server/metrics"
+	"github.com/david88558855/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/pkg/util/metric"
+	server "github.com/david88558855/frp-package/server/metrics"
 )
 
 var (

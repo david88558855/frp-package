@@ -20,8 +20,8 @@ import (
 
 	libio "github.com/fatedier/golib/io"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
 )
 
 type STCPVisitor struct {

@@ -20,8 +20,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/SianHH/frp-package/pkg/util/util"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
+	"github.com/david88558855/frp-package/pkg/util/util"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
 )
 
 type Manager struct {

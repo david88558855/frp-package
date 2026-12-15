@@ -18,11 +18,11 @@ import (
 	"context"
 	"net"
 
-	"github.com/SianHH/frp-package/client"
-	"github.com/SianHH/frp-package/pkg/config/source"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/client"
+	"github.com/david88558855/frp-package/pkg/config/source"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
 )
 
 type ClientOptions struct {

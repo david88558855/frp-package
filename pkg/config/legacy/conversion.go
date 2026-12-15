@@ -17,8 +17,8 @@ package legacy
 import (
 	"strings"
 
-	"github.com/SianHH/frp-package/pkg/config/types"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/config/types"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 )
 
 func Convert_ClientCommonConf_To_v1(conf *ClientCommonConf) *v1.ClientCommonConfig {

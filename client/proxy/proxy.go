@@ -28,15 +28,15 @@ import (
 	libnet "github.com/fatedier/golib/net"
 	"golang.org/x/time/rate"
 
-	"github.com/SianHH/frp-package/pkg/config/types"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/msg"
-	plugin "github.com/SianHH/frp-package/pkg/plugin/client"
-	"github.com/SianHH/frp-package/pkg/transport"
-	"github.com/SianHH/frp-package/pkg/util/limit"
-	netpkg "github.com/SianHH/frp-package/pkg/util/net"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
-	"github.com/SianHH/frp-package/pkg/vnet"
+	"github.com/david88558855/frp-package/pkg/config/types"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/msg"
+	plugin "github.com/david88558855/frp-package/pkg/plugin/client"
+	"github.com/david88558855/frp-package/pkg/transport"
+	"github.com/david88558855/frp-package/pkg/util/limit"
+	netpkg "github.com/david88558855/frp-package/pkg/util/net"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
+	"github.com/david88558855/frp-package/pkg/vnet"
 )
 
 var proxyFactoryRegistry = map[reflect.Type]func(*BaseProxy, v1.ProxyConfigurer) Proxy{}

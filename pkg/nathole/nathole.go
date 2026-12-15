@@ -28,9 +28,9 @@ import (
 	"golang.org/x/net/ipv4"
 	"k8s.io/apimachinery/pkg/util/sets"
 
-	"github.com/SianHH/frp-package/pkg/msg"
-	"github.com/SianHH/frp-package/pkg/transport"
-	"github.com/SianHH/frp-package/pkg/util/xlog"
+	"github.com/david88558855/frp-package/pkg/msg"
+	"github.com/david88558855/frp-package/pkg/transport"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
 )
 
 var (

@@ -18,7 +18,7 @@ import (
 	"net/http"
 	"net/http/pprof"
 
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 )
 
 // NewMetricsServer creates a listener with only health, optional metrics, and

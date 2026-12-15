@@ -17,8 +17,8 @@ package v1
 import (
 	"reflect"
 
-	"github.com/SianHH/frp-package/pkg/util/jsonx"
-	"github.com/SianHH/frp-package/pkg/util/util"
+	"github.com/david88558855/frp-package/pkg/util/jsonx"
+	"github.com/david88558855/frp-package/pkg/util/util"
 )
 
 const (

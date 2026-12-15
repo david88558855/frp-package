@@ -1,8 +1,8 @@
 package main
 
 import (
-	"github.com/SianHH/frp-package/package/frpc"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/package/frpc"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
 	"log"
 )
 

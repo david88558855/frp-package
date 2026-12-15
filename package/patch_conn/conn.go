@@ -15,7 +15,7 @@
 package patch_conn
 
 // patch 暴露统计流量hook，实现http长连接情况下，能够实时更新流量
-// "github.com/SianHH/frp-package/pkg/util/net"
+// "github.com/david88558855/frp-package/pkg/util/net"
 
 import (
 	"context"
@@ -29,7 +29,7 @@ import (
 	quic "github.com/apernet/quic-go"
 	"github.com/fatedier/golib/crypto"
 
-	"github.com/SianHH/frp-package/pkg/util/xlog"
+	"github.com/david88558855/frp-package/pkg/util/xlog"
 )
 
 type ContextGetter interface {

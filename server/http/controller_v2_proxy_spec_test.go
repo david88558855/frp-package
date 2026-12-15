@@ -19,10 +19,10 @@ import (
 	"strings"
 	"testing"
 
-	configtypes "github.com/SianHH/frp-package/pkg/config/types"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	"github.com/SianHH/frp-package/pkg/metrics/mem"
-	"github.com/SianHH/frp-package/server/http/model"
+	configtypes "github.com/david88558855/frp-package/pkg/config/types"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	"github.com/david88558855/frp-package/pkg/metrics/mem"
+	"github.com/david88558855/frp-package/server/http/model"
 )
 
 func TestBuildV2ProxySpecAllTypesAndRedaction(t *testing.T) {

@@ -12,11 +12,11 @@ import (
 
 	"github.com/gorilla/mux"
 
-	"github.com/SianHH/frp-package/client/configmgmt"
-	"github.com/SianHH/frp-package/client/http/model"
-	"github.com/SianHH/frp-package/client/proxy"
-	v1 "github.com/SianHH/frp-package/pkg/config/v1"
-	httppkg "github.com/SianHH/frp-package/pkg/util/http"
+	"github.com/david88558855/frp-package/client/configmgmt"
+	"github.com/david88558855/frp-package/client/http/model"
+	"github.com/david88558855/frp-package/client/proxy"
+	v1 "github.com/david88558855/frp-package/pkg/config/v1"
+	httppkg "github.com/david88558855/frp-package/pkg/util/http"
 )
 
 type fakeConfigManager struct {

@@ -20,8 +20,8 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/SianHH/frp-package/pkg/util/log"
-	"github.com/SianHH/frp-package/pkg/util/version"
+	"github.com/david88558855/frp-package/pkg/util/log"
+	"github.com/david88558855/frp-package/pkg/util/version"
 )
 
 var NotFoundPagePath = ""
@@ -43,7 +43,7 @@ const (
 <h1>The page you requested was not found.</h1>
 <p>Sorry, the page you are looking for is currently unavailable.<br/>
 Please try again later.</p>
-<p>The server is powered by <a href="https://github.com/SianHH/frp-package">frp</a>.</p>
+<p>The server is powered by <a href="https://github.com/david88558855/frp-package">frp</a>.</p>
 <p><em>Faithfully yours, frp.</em></p>
 </body>
 </html>

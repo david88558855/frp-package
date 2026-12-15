@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/require"
 	clocktesting "k8s.io/utils/clock/testing"
 
-	"github.com/SianHH/frp-package/pkg/config/types"
+	"github.com/david88558855/frp-package/pkg/config/types"
 )
 
 func TestManagerDoesNotReuseReservedPortWhileAcquired(t *testing.T) {
